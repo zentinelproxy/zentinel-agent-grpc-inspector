@@ -1,6 +1,6 @@
 [package]
 name = "zentinel-agent-grpc-inspector"
-version = "0.5.0"
+version = "0.5.1"
 edition = "2021"
 license = "Apache-2.0"
 description = "gRPC security agent for Zentinel - method authorization, rate limiting, metadata inspection"
@@ -10,7 +10,7 @@ categories = ["network-programming", "web-programming"]
 
 [dependencies]
 # Zentinel agent protocol (v2)
-zentinel-agent-protocol = "0.6"
+zentinel-agent-protocol = "0.6.69"
 
 # Async runtime
 tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "time", "signal"] }
