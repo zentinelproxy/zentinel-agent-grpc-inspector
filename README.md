@@ -1,8 +1,8 @@
 <p align="center">
   <a href="https://zentinelproxy.io">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zentinelproxy/design/main/marks/banner/zentinel-agent-grpc-inspector-banner-on-dark.svg">
-      <img alt="Zentinel gRPC inspector agent" src="https://raw.githubusercontent.com/zentinelproxy/design/main/marks/banner/zentinel-agent-grpc-inspector-banner-on-light.svg" height="64">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zentinelproxy/design/main/marks/readme/zentinel-agent-grpc-inspector-dark.webp">
+      <img alt="Zentinel gRPC inspector agent: Decides which methods may be called." src="https://raw.githubusercontent.com/zentinelproxy/design/main/marks/readme/zentinel-agent-grpc-inspector-light.webp">
     </picture>
   </a>
 </p>
